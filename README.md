@@ -1,6 +1,6 @@
 # 🎮 Video Game Sales Analysis Dashboard (Tableau)
 
-![Sales Dashboard](/mnt/data/Sales_Dashboard.png)
+![Sales Dashboard](Sales_Dashboard.png)
 
 
 
